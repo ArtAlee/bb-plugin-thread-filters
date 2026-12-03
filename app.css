@@ -1,0 +1,22 @@
+.tf-root { color: var(--sidebar-foreground); font: inherit; padding: 0 4px 12px; }
+.tf-toolbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; padding: 4px 0 10px; }
+.tf-toolbar button { display: flex; align-items: center; justify-content: center; gap: 3px; width: 100%; min-width: 0; height: 32px; box-sizing: border-box; border-radius: 6px; padding: 5px 2px; font-size: 10px; white-space: nowrap; background: transparent; color: inherit; cursor: pointer; }
+.tf-toolbar button:hover, .tf-toolbar button[aria-pressed="true"], .tf-row:hover, .tf-row[data-active="true"] { background: var(--sidebar-accent); }
+.tf-toolbar button[aria-pressed="true"] { color: var(--sidebar-accent-foreground); font-weight: 600; }
+.tf-toolbar button:disabled { opacity: .5; cursor: default; }
+.tf-count { font-variant-numeric: tabular-nums; font-size: 9px; }
+.tf-root button:focus-visible, .tf-root a:focus-visible { outline: 2px solid var(--sidebar-ring); outline-offset: -2px; }
+.tf-caption { display: flex; align-items: center; justify-content: space-between; padding: 0 6px 8px; color: var(--muted-foreground); font-size: 11px; }
+.tf-caption button { min-height: 28px; cursor: pointer; color: var(--sidebar-foreground); }
+.tf-row { display: flex; align-items: center; border-radius: 6px; }
+.tf-row a { display: flex; align-items: center; gap: 8px; padding: 7px 6px; min-width: 0; flex: 1; text-decoration: none; color: inherit; }
+.tf-text { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.tf-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.tf-project { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; color: var(--muted-foreground); }
+.tf-menu { display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 32px; cursor: pointer; }
+.tf-empty { padding: 16px 6px; font-size: 12px; color: var(--muted-foreground); }
+@media (pointer: coarse) { .tf-toolbar button, .tf-menu { min-height: 44px; } .tf-row a { min-height: 44px; } }
+
+.tf-fixed { padding: 0 8px; background: var(--sidebar); }
+.tf-fixed .tf-toolbar { padding: 4px 0; }
+.tf-results:empty { padding: 0; }
